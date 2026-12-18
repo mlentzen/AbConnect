@@ -19,6 +19,8 @@ vivoactive5.resourcePath = $(base.resourcePath);resources-launcher/56x56
 
 # 60x60
 d2mach1.resourcePath = $(base.resourcePath);resources-launcher/60x60
+descentmk343mm.resourcePath = $(base.resourcePath);resources-launcher/60x60
+descentmk351mm.resourcePath = $(base.resourcePath);resources-launcher/60x60
 epix2.resourcePath = $(base.resourcePath);resources-launcher/60x60
 epix2pro42mm.resourcePath = $(base.resourcePath);resources-launcher/60x60
 epix2pro47mm.resourcePath = $(base.resourcePath);resources-launcher/60x60
